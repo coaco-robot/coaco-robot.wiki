@@ -4,7 +4,7 @@ In this organization we mainly use the following tools:
 
 - Linux computer
 - ROS OS [http://www.ros.org/](http://www.ros.org/)
-- CMake based C++ compiling (GCC)
+- Python 3, 4 spaces PEP8 compliant
 - Git VCS
 
 # Git workflow

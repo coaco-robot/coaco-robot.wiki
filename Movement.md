@@ -1,9 +1,9 @@
 ## Inputs - move_it:
-* ### Distance
+### Distance
 float32 in cm
-* ### Angle
+### Angle
 int16 in degrees
-* ### Open/close
+### Open/close
 uint8
 * 0: do nothing
 * 1: close

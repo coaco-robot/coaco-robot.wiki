@@ -5,6 +5,6 @@ float32 in cm
 int16 in degrees
 * ### Open/close
 uint8
-** 0: do nothing
-** 1: close
-** 2: open
+1. 0: do nothing
+2. 1: close
+3. 2: open

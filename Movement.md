@@ -1,3 +1,4 @@
+Manages movement for motor and gripper control.
 ## Inputs - move_it:
 ### Distance
 * float32 in cm

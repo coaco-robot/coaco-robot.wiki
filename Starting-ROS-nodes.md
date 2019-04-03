@@ -7,6 +7,9 @@
 ### Can detector
 `rosrun can_detector can-detector.py`
 
+### ROSMovement
+`rosrun rosmovement movement.py`
+
 ### Neo pixels
 `roslaunch rpi_neopixel rpi_neopixel.launch`
 
